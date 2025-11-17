@@ -1,0 +1,31 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ProductLongDescriptionTranslations",
+  "description": "HTML translations of the long e-commerce description in 5 languages.",
+  "type": "object",
+  "properties": {
+    "en": {
+      "type": "string",
+      "description": "HTML translated into English."
+    },
+    "de": {
+      "type": "string",
+      "description": "HTML translated into German."
+    },
+    "es": {
+      "type": "string",
+      "description": "HTML translated into Spanish."
+    },
+    "it": {
+      "type": "string",
+      "description": "HTML translated into Italian."
+    },
+    "nl": {
+      "type": "string",
+      "description": "HTML translated into Dutch."
+    }
+  },
+  "required": ["en", "de", "es", "it", "nl"],
+  "additionalProperties": false
+}
+
